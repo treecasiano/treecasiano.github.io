@@ -1,4 +1,4 @@
-# Tree Casiano, GIS Developer Portfolio
+# Theresa ("Tree") Casiano, GIS Developer Portfolio
 
 A modern, single-page portfolio website built using native web components and vanilla CSS.
 
