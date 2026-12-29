@@ -70,7 +70,7 @@ class HeaderComponent extends HTMLElement {
         }
       </style>
       <div class="header-content">
-        <a href="#about" class="name">Tree Casiano</a>
+        <a href="#about" class="name">Theresa Casiano</a>
         <nav>
           <a href="#about">About</a>
           <a href="#projects">Projects</a>
@@ -249,12 +249,11 @@ class AboutComponent extends HTMLElement {
         } 
       </style>
       <div class="section-header">
-        <h1>Hello, World! I'm Tree. I make maps and build apps.</h1>
+        <h1>Hello, World! I'm Theresa. I make maps and build apps.</h1>
       </div>
 
 
-      <p>I'm a full stack developer specializing in interactive maps and data visualization. I build accessible, intuitive web interfaces that make complex spatial data meaningful and actionable.</p>
-      <p>I enjoy working across the stack - from crafting pixel-perfect UIs to optimizing database queries. I'm especially interested in web cartography, web accessibility, information visualization, and data literacy.</p>
+      <p>I bring full-stack development and a background in GIS together to create interactive maps and clear, useful ways to explore data. I’m interested in applying those skills to spatial questions—from understanding local environments to supporting the people working to care for them.</p>
       <scroll-arrow next-section="#projects"></scroll-arrow>
       </div>
     `;
@@ -560,7 +559,7 @@ class ContactComponent extends HTMLElement {
           <h2>Get in Touch</h2>
         </div>
         <div class="contact-links">
-          <a href="https://www.linkedin.com/in/treecasiano" class="contact-link" target="_blank" rel="noopener noreferrer">
+          <a href="https://www.linkedin.com/in/theresacasiano" class="contact-link" target="_blank" rel="noopener noreferrer">
             <svg viewBox="0 0 24 24">
               <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
             </svg>
